@@ -1,0 +1,77 @@
+name: CI
+
+on:
+  push:
+    branches: [version-16, "phase-*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Install, migrate and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    services:
+      redis-cache:
+        image: redis:alpine
+        ports: ["13000:6379"]
+      redis-queue:
+        image: redis:alpine
+        ports: ["11000:6379"]
+      mariadb:
+        image: mariadb:11.8
+        env:
+          MYSQL_ROOT_PASSWORD: root
+        ports: ["3306:3306"]
+        options: --health-cmd="mariadb-admin ping" --health-interval=5s --health-timeout=2s --health-retries=10
+
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Set up bench
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y mariadb-client libmariadb-dev
+          pip install frappe-bench
+          bench init --skip-redis-config-generation --skip-assets --frappe-branch version-16 \
+            --python "$(which python)" ~/frappe-bench
+
+      - name: Install apps
+        working-directory: /home/runner/frappe-bench
+        run: |
+          bench get-app --skip-assets --branch version-16 erpnext
+          bench get-app --skip-assets vormela_fleet "$GITHUB_WORKSPACE"
+          bench setup requirements --dev
+          bench new-site --db-root-password root --admin-password admin test_site
+          bench --site test_site install-app erpnext vormela_fleet
+
+      - name: Migrate twice
+        working-directory: /home/runner/frappe-bench
+        run: |
+          bench --site test_site migrate
+          bench --site test_site migrate
+
+      - name: Test
+        working-directory: /home/runner/frappe-bench
+        run: |
+          bench --site test_site set-config allow_tests true
+          bench --site test_site run-tests --app vormela_fleet
+
+      - name: Uninstall and reinstall
+        working-directory: /home/runner/frappe-bench
+        run: |
+          bench --site test_site uninstall-app vormela_fleet --yes --no-backup
+          bench --site test_site install-app vormela_fleet

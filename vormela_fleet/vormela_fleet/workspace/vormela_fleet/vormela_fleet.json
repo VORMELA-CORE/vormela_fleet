@@ -1,0 +1,182 @@
+{
+ "app": "vormela_fleet",
+ "charts": [
+  {
+   "chart_name": "Reservations by Status",
+   "label": "Reservations by Status"
+  },
+  {
+   "chart_name": "Vehicles by Status",
+   "label": "Vehicles by Status"
+  }
+ ],
+ "content": "[{\"id\": \"onboarding-0\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"VF Fleet Setup\", \"col\": 12}}, {\"id\": \"onboarding-1\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"VF Rental Desk\", \"col\": 12}}, {\"id\": \"onboarding-2\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"VF Fleet Workshop\", \"col\": 12}}, {\"id\": \"card-0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Rentals Out Now\", \"col\": 4}}, {\"id\": \"card-1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Due Back Today\", \"col\": 4}}, {\"id\": \"card-2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Overdue Returns\", \"col\": 4}}, {\"id\": \"card-3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Reservations to Confirm\", \"col\": 4}}, {\"id\": \"card-4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Vehicles in Maintenance\", \"col\": 4}}, {\"id\": \"card-5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Damage\", \"col\": 4}}, {\"id\": \"chart-0\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Reservations by Status\", \"col\": 6}}, {\"id\": \"chart-1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Vehicles by Status\", \"col\": 6}}, {\"id\": \"fleet-head\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Fleet</span>\", \"col\": 12}}, {\"id\": \"rent-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Reservations\", \"col\": 3}}, {\"id\": \"rent-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Contracts\", \"col\": 3}}, {\"id\": \"rent-3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inspections\", \"col\": 3}}, {\"id\": \"rent-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Damage\", \"col\": 3}}, {\"id\": \"rent-5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Assignments\", \"col\": 3}}, {\"id\": \"care-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Maintenance\", \"col\": 3}}, {\"id\": \"care-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fuel\", \"col\": 3}}, {\"id\": \"care-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Due\", \"col\": 3}}, {\"id\": \"care-3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Operating Costs\", \"col\": 3}}, {\"id\": \"rent-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Availability\", \"col\": 3}}, {\"id\": \"fleet-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle\", \"col\": 3}}, {\"id\": \"fleet-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Driver\", \"col\": 3}}, {\"id\": \"fleet-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Document\", \"col\": 3}}, {\"id\": \"fleet-3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle Category\", \"col\": 3}}, {\"id\": \"fleet-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Location\", \"col\": 3}}, {\"id\": \"fleet-5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Register\", \"col\": 3}}, {\"id\": \"fleet-6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Document Expiry\", \"col\": 3}}, {\"id\": \"report-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Activity\", \"col\": 3}}, {\"id\": \"report-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Utilization\", \"col\": 3}}, {\"id\": \"report-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Driver Assignments\", \"col\": 3}}]",
+ "creation": "2026-12-08 20:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "icon": "car",
+ "label": "Vormela Fleet",
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "Vormela Fleet",
+ "number_cards": [
+  {
+   "label": "Rentals Out Now",
+   "number_card_name": "Rentals Out Now"
+  },
+  {
+   "label": "Due Back Today",
+   "number_card_name": "Due Back Today"
+  },
+  {
+   "label": "Overdue Returns",
+   "number_card_name": "Overdue Returns"
+  },
+  {
+   "label": "Reservations to Confirm",
+   "number_card_name": "Reservations to Confirm"
+  },
+  {
+   "label": "Vehicles in Maintenance",
+   "number_card_name": "Vehicles in Maintenance"
+  },
+  {
+   "label": "Open Damage",
+   "number_card_name": "Open Damage"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Fleet Manager"
+  },
+  {
+   "role": "Fleet Rental Manager"
+  },
+  {
+   "role": "Fleet Rental Agent"
+  },
+  {
+   "role": "Fleet Driver"
+  },
+  {
+   "role": "Maintenance Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  }
+ ],
+ "shortcuts": [
+  {
+   "label": "Reservations",
+   "link_to": "Rental Reservation",
+   "type": "DocType"
+  },
+  {
+   "label": "Contracts",
+   "link_to": "Rental Contract",
+   "type": "DocType"
+  },
+  {
+   "label": "Inspections",
+   "link_to": "Vehicle Inspection",
+   "type": "DocType"
+  },
+  {
+   "label": "Damage",
+   "link_to": "Vehicle Damage",
+   "type": "DocType"
+  },
+  {
+   "label": "Assignments",
+   "link_to": "Fleet Assignment",
+   "type": "DocType"
+  },
+  {
+   "label": "Maintenance",
+   "link_to": "Vehicle Maintenance",
+   "type": "DocType"
+  },
+  {
+   "label": "Fuel",
+   "link_to": "Fleet Fuel Entry",
+   "type": "DocType"
+  },
+  {
+   "label": "Service Due",
+   "link_to": "Vehicle Service Due",
+   "type": "Report"
+  },
+  {
+   "label": "Operating Costs",
+   "link_to": "Vehicle Operating Costs",
+   "type": "Report"
+  },
+  {
+   "label": "Availability",
+   "link_to": "Vehicle Availability",
+   "type": "Report"
+  },
+  {
+   "label": "Vehicle",
+   "link_to": "Vehicle",
+   "type": "DocType"
+  },
+  {
+   "label": "Driver",
+   "link_to": "Driver",
+   "type": "DocType"
+  },
+  {
+   "label": "Fleet Document",
+   "link_to": "Fleet Document",
+   "type": "DocType"
+  },
+  {
+   "label": "Vehicle Category",
+   "link_to": "Vehicle Category",
+   "type": "DocType"
+  },
+  {
+   "label": "Location",
+   "link_to": "Location",
+   "type": "DocType"
+  },
+  {
+   "label": "Fleet Register",
+   "link_to": "Fleet Register",
+   "type": "Report"
+  },
+  {
+   "label": "Document Expiry",
+   "link_to": "Fleet Document Expiry",
+   "type": "Report"
+  },
+  {
+   "label": "Rental Activity",
+   "link_to": "Rental Activity",
+   "type": "Report"
+  },
+  {
+   "label": "Utilization",
+   "link_to": "Vehicle Utilization",
+   "type": "Report"
+  },
+  {
+   "label": "Driver Assignments",
+   "link_to": "Driver Assignments",
+   "type": "Report"
+  }
+ ],
+ "standard": 1,
+ "title": "Vormela Fleet",
+ "type": "Workspace"
+}

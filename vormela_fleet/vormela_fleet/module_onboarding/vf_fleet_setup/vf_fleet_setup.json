@@ -1,0 +1,40 @@
+{
+ "allow_roles": [
+  {
+   "role": "Fleet Manager"
+  }
+ ],
+ "creation": "2026-12-09 23:59:00.000000",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "VF Fleet Setup",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "is_optional": 0,
+   "step": "VF Add a Vehicle Category"
+  },
+  {
+   "is_optional": 0,
+   "step": "VF Add a Vehicle"
+  },
+  {
+   "is_optional": 0,
+   "step": "VF Record a Vehicle Document"
+  },
+  {
+   "is_optional": 0,
+   "step": "VF Add a Driver"
+  },
+  {
+   "is_optional": 0,
+   "step": "VF See the Fleet Register"
+  }
+ ],
+ "title": "Fleet Setup"
+}

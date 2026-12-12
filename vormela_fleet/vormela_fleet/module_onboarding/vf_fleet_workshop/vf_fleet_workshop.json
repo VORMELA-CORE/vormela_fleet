@@ -1,0 +1,32 @@
+{
+ "allow_roles": [
+  {
+   "role": "Maintenance Manager"
+  }
+ ],
+ "creation": "2026-12-09 23:59:00.000000",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "VF Fleet Workshop",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "is_optional": 0,
+   "step": "VF See Which Services are Due"
+  },
+  {
+   "is_optional": 0,
+   "step": "VF Plan a Maintenance Job"
+  },
+  {
+   "is_optional": 0,
+   "step": "VF See Expiring Documents"
+  }
+ ],
+ "title": "Fleet Workshop"
+}

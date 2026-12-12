@@ -1,0 +1,52 @@
+{
+ "creation": "2026-12-09 23:59:00.000000",
+ "docstatus": 0,
+ "doctype": "Form Tour",
+ "idx": 0,
+ "is_standard": 1,
+ "list_name": "List",
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "VF Fleet Vehicle",
+ "owner": "Administrator",
+ "reference_doctype": "Vehicle",
+ "save_on_complete": 0,
+ "steps": [
+  {
+   "description": "The plate is how the vehicle is found everywhere.",
+   "fieldname": "license_plate",
+   "label": "Number plate",
+   "position": "Bottom",
+   "title": "Number plate",
+   "ui_tour": 0
+  },
+  {
+   "description": "The company that runs this vehicle. Its bookings and costs stay with that company.",
+   "fieldname": "company",
+   "label": "Company",
+   "position": "Bottom",
+   "title": "Company",
+   "ui_tour": 0
+  },
+  {
+   "description": "Customers book a category. A vehicle without one is not managed by the fleet.",
+   "fieldname": "vf_category",
+   "label": "Category",
+   "position": "Bottom",
+   "title": "Category",
+   "ui_tour": 0
+  },
+  {
+   "description": "Say whether you own it, lease it or run it for someone else.",
+   "fieldname": "vf_ownership",
+   "label": "Ownership",
+   "position": "Bottom",
+   "title": "Ownership",
+   "ui_tour": 0
+  }
+ ],
+ "title": "Fleet Vehicle",
+ "ui_tour": 0,
+ "view_name": "Workspaces"
+}

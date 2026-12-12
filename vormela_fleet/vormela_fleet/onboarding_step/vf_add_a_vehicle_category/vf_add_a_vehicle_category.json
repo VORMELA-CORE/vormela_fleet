@@ -1,0 +1,19 @@
+{
+ "action": "Create Entry",
+ "action_label": "New Vehicle Category",
+ "creation": "2026-12-09 23:59:00.000000",
+ "description": "Group vehicles the way you rent them, and set the item that carries the daily, weekly and monthly prices. To look around first, a System Manager can add demo data from Fleet Settings.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "name": "VF Add a Vehicle Category",
+ "owner": "Administrator",
+ "reference_document": "Vehicle Category",
+ "show_full_form": 1,
+ "title": "Add a Vehicle Category",
+ "validate_action": 1
+}

@@ -1,0 +1,21 @@
+# Vormela Fleet
+
+> Open-source car rental and fleet management app for ERPNext and Frappe version 16, by Vormela Core. MIT licence.
+
+Vormela Fleet adds reservations, availability without double booking, rental contracts, handover and return
+inspections, damage and extra charges, invoicing and security deposits through standard ERPNext documents,
+maintenance and service plans, fuel and running costs, company vehicle assignments, reports and dashboards. It needs
+Frappe and ERPNext 16.61 or later on MariaDB. It has no telemetry and keeps all data on the customer's own site.
+
+## Docs
+
+- [README](https://github.com/VORMELA-CORE/vormela_fleet/blob/version-16/README.md): features, install, roles, FAQ
+- [User manual](https://arc.vormelacore.com/fleet): eleven chapters with screenshots
+- [System architecture](https://github.com/VORMELA-CORE/vormela_fleet/blob/version-16/docs/architecture/SYSTEM_ARCHITECTURE.md)
+- [Privacy](https://github.com/VORMELA-CORE/vormela_fleet/blob/version-16/PRIVACY.md) and [Terms](https://github.com/VORMELA-CORE/vormela_fleet/blob/version-16/TERMS.md)
+
+## About
+
+- Publisher: Vormela Core, https://vormelacore.com
+- Developer: Hassan Ali, https://hassanalifrappe.dev/
+- Support: support@vormelacore.com

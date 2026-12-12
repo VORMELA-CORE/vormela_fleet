@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "New Rental Contract",
+ "creation": "2026-12-09 23:59:00.000000",
+ "description": "Turn a booking into an agreement for a particular vehicle.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "form_tour": "VF Fleet Rental Contract",
+ "idx": 0,
+ "is_complete": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "name": "VF Write a Rental Contract",
+ "owner": "Administrator",
+ "reference_document": "Rental Contract",
+ "show_form_tour": 1,
+ "show_full_form": 1,
+ "title": "Write a Rental Contract",
+ "validate_action": 1
+}

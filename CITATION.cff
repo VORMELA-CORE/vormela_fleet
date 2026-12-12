@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: Vormela Fleet
+message: If you use this software, please cite it as below.
+type: software
+abstract: Open-source car rental and fleet management app for ERPNext and Frappe version 16.
+authors:
+  - family-names: Ali
+    given-names: Hassan
+    website: https://hassanalifrappe.dev/
+    alias: Hassan0703
+repository-code: https://github.com/VORMELA-CORE/vormela_fleet
+url: https://vormelacore.com
+license: MIT
+keywords:
+  - frappe
+  - erpnext
+  - car rental
+  - fleet management

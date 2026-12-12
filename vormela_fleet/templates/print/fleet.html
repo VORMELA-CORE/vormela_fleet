@@ -1,0 +1,44 @@
+{% macro header(title) %}
+{% if no_letterhead %}
+{% elif letter_head %}
+<div class="letter-head">{{ letter_head }}</div>
+{% else %}
+{% set company = company_identity(doc.company) %}
+<div style="margin-bottom: 12px; border-bottom: 1px solid #ccc; padding-bottom: 8px">
+	{% if company.logo %}<img src="{{ company.logo | e }}" style="max-height: 60px; max-width: 220px">{% endif %}
+	<div style="font-size: 18px; font-weight: bold">{{ company.name | e }}</div>
+	{% if company.address %}<div>{{ company.address | e }}</div>{% endif %}
+	{% if company.contact %}<div>{{ company.contact | e }}</div>{% endif %}
+	{% if company.tax_id %}<div>{{ _("Tax ID") }}: {{ company.tax_id | e }}</div>{% endif %}
+</div>
+{% endif %}
+<h3 style="margin: 8px 0">{{ title }} <small class="pull-right">{{ doc.name }}</small></h3>
+{% endmacro %}
+
+{% macro facts(rows) %}
+<table class="table table-bordered table-condensed" style="word-wrap: break-word">
+	{% for label, value in rows if value %}
+	<tr>
+		<th style="width: 30%">{{ label }}</th>
+		<td>{{ value | e }}</td>
+	</tr>
+	{% endfor %}
+</table>
+{% endmacro %}
+
+{% macro paragraph(title, text) %}
+{% if text %}
+<h5>{{ title }}</h5>
+<p style="white-space: pre-wrap">{{ text | e }}</p>
+{% endif %}
+{% endmacro %}
+
+{% macro signatures(left, right) %}
+<table style="width: 100%; margin-top: 50px; page-break-inside: avoid">
+	<tr>
+		<td style="width: 45%; border-top: 1px solid #000">{{ left }}</td>
+		<td></td>
+		<td style="width: 45%; border-top: 1px solid #000">{{ right }}</td>
+	</tr>
+</table>
+{% endmacro %}

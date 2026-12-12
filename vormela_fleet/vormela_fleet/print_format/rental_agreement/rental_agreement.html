@@ -1,0 +1,48 @@
+{% from "vormela_fleet/templates/print/fleet.html" import header, facts, paragraph, signatures with context %}
+{{ header(_("Rental Agreement") if doc.docstatus == 1 else _("Rental Agreement") ~ " - " ~ _(doc.status)) }}
+{{ facts([
+	(_("Customer"), doc.customer_name or doc.customer),
+	(_("Vehicle"), vehicle_label(doc.vehicle)),
+	(_("Vehicle Category"), doc.vehicle_category),
+	(_("From"), doc.get_formatted("start_datetime")),
+	(_("Pickup Location"), doc.pickup_location),
+	(_("Due Back"), doc.get_formatted("end_datetime")),
+	(_("Return Location"), doc.return_location),
+	(_("Chauffeur"), frappe.db.get_value("Driver", doc.driver, "full_name") if doc.driver else None),
+	(_("Handed Over"), doc.get_formatted("handed_over_at") if doc.handed_over_at else None),
+	(_("Odometer Out"), doc.odometer_out),
+	(_("Returned"), doc.get_formatted("returned_at") if doc.returned_at else None),
+	(_("Odometer In"), doc.odometer_in),
+]) }}
+
+{% if doc.drivers %}
+<h5>{{ _("Authorized Drivers") }}</h5>
+<table class="table table-bordered table-condensed">
+	{% for row in doc.drivers %}
+	<tr><td>{{ (frappe.db.get_value("Driver", row.driver, "full_name") or row.driver) | e }}</td></tr>
+	{% endfor %}
+</table>
+{% endif %}
+
+<h5>{{ _("Price") }}</h5>
+<table class="table table-bordered table-condensed" style="page-break-inside: auto">
+	<tr><th>{{ _("Rental") }}</th><td class="text-right">{{ doc.get_formatted("rental_amount") }}</td></tr>
+	{% for row in doc.charges %}
+	<tr style="page-break-inside: avoid">
+		<td>{{ _(row.charge_type) }}{% if row.reason %}: {{ row.reason | e }}{% endif %}</td>
+		<td class="text-right">{{ row.get_formatted("amount", doc) }}</td>
+	</tr>
+	{% endfor %}
+	<tr><th>{{ _("Total before Tax") }}</th><th class="text-right">{{ doc.get_formatted("total_amount") }}</th></tr>
+</table>
+{{ facts([
+	(_("Security Deposit"), doc.get_formatted("deposit_amount") if doc.deposit_amount else None),
+	(_("Kilometres Included per Day"), doc.included_km_per_day),
+	(_("Rate per Extra Kilometre"), doc.get_formatted("excess_km_rate") if doc.excess_km_rate else None),
+]) }}
+
+{% if doc.terms %}
+<h5>{{ _("Terms and Conditions") }}</h5>
+<div>{{ doc.terms }}</div>
+{% endif %}
+{{ signatures(_("Customer"), _("For the Company")) }}

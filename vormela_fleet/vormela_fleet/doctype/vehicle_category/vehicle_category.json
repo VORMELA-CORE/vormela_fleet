@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:category_name",
+ "creation": "2026-12-08 22:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "category_name",
+  "description",
+  "rental_item",
+  "turnaround_minutes",
+  "section_break_terms",
+  "terms_currency",
+  "deposit_amount",
+  "column_break_km",
+  "included_km_per_day",
+  "excess_km_rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "category_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Category Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "description": "A non-stock item measured in Day. Its Day, Week and Month prices are the rates.",
+   "fieldname": "rental_item",
+   "fieldtype": "Link",
+   "label": "Rental Item",
+   "options": "Item"
+  },
+  {
+   "default": "60",
+   "description": "Time to prepare the vehicle after each return.",
+   "fieldname": "turnaround_minutes",
+   "fieldtype": "Int",
+   "label": "Turnaround (Minutes)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "section_break_terms",
+   "fieldtype": "Section Break",
+   "label": "Contract Terms"
+  },
+  {
+   "fieldname": "terms_currency",
+   "fieldtype": "Link",
+   "label": "Terms Currency",
+   "options": "Currency",
+   "mandatory_depends_on": "eval:doc.excess_km_rate || doc.deposit_amount"
+  },
+  {
+   "fieldname": "deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Security Deposit",
+   "options": "terms_currency",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_km",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "included_km_per_day",
+   "fieldtype": "Int",
+   "label": "Included Km per Day",
+   "description": "0 means unlimited.",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "excess_km_rate",
+   "fieldtype": "Currency",
+   "label": "Rate per Extra Km",
+   "options": "terms_currency",
+   "non_negative": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-09 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "Vehicle Category",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Rental Manager",
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Rental Agent"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Maintenance Manager"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User"
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

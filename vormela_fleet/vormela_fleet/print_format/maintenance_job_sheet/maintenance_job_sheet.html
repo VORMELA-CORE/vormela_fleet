@@ -1,0 +1,17 @@
+{% from "vormela_fleet/templates/print/fleet.html" import header, facts, paragraph, signatures with context %}
+{{ header(_("Maintenance Job Sheet")) }}
+{{ facts([
+	(_("Vehicle"), vehicle_label(doc.vehicle)),
+	(_("Type"), _(doc.maintenance_type)),
+	(_("Service"), doc.service),
+	(_("Status"), _(doc.status)),
+	(_("Workshop or Supplier"), doc.supplier),
+	(_("Planned From"), doc.get_formatted("from_datetime")),
+	(_("Planned Until"), doc.get_formatted("to_datetime")),
+	(_("Started"), doc.get_formatted("started_at") if doc.started_at else None),
+	(_("Completed"), doc.get_formatted("completed_at") if doc.completed_at else None),
+	(_("Odometer"), doc.odometer),
+]) }}
+{{ paragraph(_("Work Required"), doc.description) }}
+{{ paragraph(_("Work Done"), doc.work_done) }}
+{{ signatures(_("Workshop"), _("Checked By")) }}

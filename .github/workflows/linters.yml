@@ -1,0 +1,39 @@
+name: Linters
+
+on:
+  push:
+    branches: [version-16, "phase-*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linters-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint and security scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+
+      - name: Pre-commit
+        run: |
+          pip install pre-commit
+          pre-commit run --all-files --show-diff-on-failure
+
+      - name: Semgrep
+        run: |
+          pip install semgrep
+          git clone --depth 1 https://github.com/frappe/semgrep-rules.git /tmp/frappe-semgrep-rules
+          semgrep scan --error --config /tmp/frappe-semgrep-rules/rules --config r/python.lang.correctness .
+
+      - name: Dependency audit
+        run: |
+          pip install pip-audit
+          pip-audit --desc on .

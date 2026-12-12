@@ -1,0 +1,73 @@
+{
+ "app": "vormela_fleet",
+ "charts": [
+  {
+   "chart_name": "Rental Revenue by Month",
+   "label": "Rental Revenue by Month"
+  }
+ ],
+ "content": "[{\"id\": \"onboarding-0\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"VF Fleet Billing\", \"col\": 12}}, {\"id\": \"card-0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Rental Revenue This Month\", \"col\": 3}}, {\"id\": \"card-1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Unpaid Rental Invoices\", \"col\": 3}}, {\"id\": \"chart-0\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Rental Revenue by Month\", \"col\": 12}}, {\"id\": \"report-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Billing\", \"col\": 3}}, {\"id\": \"report-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rental Revenue\", \"col\": 3}}, {\"id\": \"report-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Profitability\", \"col\": 3}}, {\"id\": \"report-3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Operating Costs\", \"col\": 3}}, {\"id\": \"report-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Receivables\", \"col\": 3}}]",
+ "creation": "2026-12-09 23:30:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "icon": "receipt",
+ "label": "Fleet Finance",
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "Fleet Finance",
+ "number_cards": [
+  {
+   "label": "Rental Revenue This Month",
+   "number_card_name": "Rental Revenue This Month"
+  },
+  {
+   "label": "Unpaid Rental Invoices",
+   "number_card_name": "Unpaid Rental Invoices"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "Vormela Fleet",
+ "public": 1,
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  }
+ ],
+ "shortcuts": [
+  {
+   "label": "Rental Billing",
+   "link_to": "Rental Billing",
+   "type": "Report"
+  },
+  {
+   "label": "Rental Revenue",
+   "link_to": "Rental Revenue",
+   "type": "Report"
+  },
+  {
+   "label": "Profitability",
+   "link_to": "Vehicle Profitability",
+   "type": "Report"
+  },
+  {
+   "label": "Operating Costs",
+   "link_to": "Vehicle Operating Costs",
+   "type": "Report"
+  },
+  {
+   "label": "Receivables",
+   "link_to": "Accounts Receivable",
+   "type": "Report"
+  }
+ ],
+ "standard": 1,
+ "title": "Fleet Finance",
+ "type": "Workspace"
+}

@@ -1,0 +1,16 @@
+{
+ "app": "vormela_fleet",
+ "creation": "2026-12-08 20:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "icon_type": "Link",
+ "label": "Vormela Fleet",
+ "link_to": "Vormela Fleet",
+ "link_type": "Workspace Sidebar",
+ "logo_url": "/assets/vormela_fleet/images/vormela-fleet-icon.svg",
+ "modified": "2026-12-09 20:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "Vormela Fleet",
+ "owner": "Administrator",
+ "standard": 1
+}

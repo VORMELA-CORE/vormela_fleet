@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "New Vehicle",
+ "creation": "2026-12-09 23:59:00.000000",
+ "description": "Add one vehicle with its category and ownership.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "form_tour": "VF Fleet Vehicle",
+ "idx": 0,
+ "is_complete": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "name": "VF Add a Vehicle",
+ "owner": "Administrator",
+ "reference_document": "Vehicle",
+ "show_form_tour": 1,
+ "show_full_form": 1,
+ "title": "Add a Vehicle",
+ "validate_action": 1
+}

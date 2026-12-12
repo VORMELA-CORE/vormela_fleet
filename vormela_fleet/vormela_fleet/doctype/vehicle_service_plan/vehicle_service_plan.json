@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "creation": "2026-12-09 18:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "service",
+  "every_months",
+  "every_km",
+  "last_done_on",
+  "last_done_km"
+ ],
+ "fields": [
+  {
+   "fieldname": "service",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service",
+   "reqd": 1
+  },
+  {
+   "fieldname": "every_months",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Every (Months)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "every_km",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Every (Km)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "last_done_on",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Counted From (Date)"
+  },
+  {
+   "fieldname": "last_done_km",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Counted From (Km)",
+   "non_negative": 1
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-09 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "Vehicle Service Plan",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

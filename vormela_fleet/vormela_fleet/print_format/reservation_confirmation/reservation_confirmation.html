@@ -1,0 +1,15 @@
+{% from "vormela_fleet/templates/print/fleet.html" import header, facts, paragraph, signatures with context %}
+{% set titles = {"Enquiry": _("Rental Quotation"), "Held": _("Rental Quotation"), "Confirmed": _("Reservation Confirmation")} %}
+{{ header(titles.get(doc.status) or _("Reservation") ~ " - " ~ _(doc.status)) }}
+{{ facts([
+	(_("Customer"), doc.customer_name or doc.customer),
+	(_("Vehicle Category"), doc.vehicle_category),
+	(_("Vehicle"), vehicle_label(doc.vehicle)),
+	(_("Pickup"), doc.get_formatted("pickup_datetime")),
+	(_("Pickup Location"), doc.pickup_location),
+	(_("Return"), doc.get_formatted("return_datetime")),
+	(_("Return Location"), doc.return_location),
+	(_("Estimated Amount"), doc.get_formatted("estimated_amount") if doc.estimated_amount else None),
+	(_("Held Until"), doc.get_formatted("hold_expires_at") if doc.status == "Held" else None),
+]) }}
+{% if doc.estimated_amount %}<p>{{ _("The estimate excludes taxes and any charges arising during the rental.") }}</p>{% endif %}

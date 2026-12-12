@@ -1,0 +1,456 @@
+{
+ "actions": [],
+ "autoname": "CON-.YYYY.-.#####",
+ "creation": "2026-12-09 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer",
+  "customer_name",
+  "company",
+  "column_break_status",
+  "status",
+  "reservation",
+  "amended_from",
+  "section_break_rental",
+  "start_datetime",
+  "end_datetime",
+  "pickup_location",
+  "return_location",
+  "column_break_vehicle",
+  "vehicle_category",
+  "vehicle",
+  "driver",
+  "section_break_drivers",
+  "drivers",
+  "section_break_price",
+  "price_list",
+  "currency",
+  "rental_amount",
+  "deposit_amount",
+  "column_break_terms_values",
+  "day_rate",
+  "week_rate",
+  "month_rate",
+  "included_km_per_day",
+  "excess_km_rate",
+  "section_break_movement",
+  "handed_over_at",
+  "odometer_out",
+  "column_break_return",
+  "returned_at",
+  "odometer_in",
+  "section_break_charges",
+  "charges",
+  "total_charges",
+  "total_amount",
+  "section_break_agreement",
+  "tc_name",
+  "terms",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Customer Name",
+   "fetch_from": "customer.customer_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_status",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nConfirmed\nActive\nReturned\nCancelled",
+   "default": "Draft",
+   "in_standard_filter": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "reservation",
+   "fieldtype": "Link",
+   "label": "Reservation",
+   "options": "Rental Reservation",
+   "no_copy": 0,
+   "search_index": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "options": "Rental Contract",
+   "print_hide": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_break_rental",
+   "fieldtype": "Section Break",
+   "label": "Rental"
+  },
+  {
+   "fieldname": "start_datetime",
+   "fieldtype": "Datetime",
+   "label": "Start",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "end_datetime",
+   "fieldtype": "Datetime",
+   "label": "Due Back",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "pickup_location",
+   "fieldtype": "Link",
+   "label": "Pickup Location",
+   "options": "Location"
+  },
+  {
+   "fieldname": "return_location",
+   "fieldtype": "Link",
+   "label": "Return Location",
+   "options": "Location"
+  },
+  {
+   "fieldname": "column_break_vehicle",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vehicle_category",
+   "fieldtype": "Link",
+   "label": "Vehicle Category",
+   "options": "Vehicle Category",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "label": "Vehicle",
+   "options": "Vehicle",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Leave empty to get any free vehicle of the category."
+  },
+  {
+   "fieldname": "driver",
+   "fieldtype": "Link",
+   "label": "Chauffeur",
+   "options": "Driver",
+   "description": "Only for rentals with a driver."
+  },
+  {
+   "fieldname": "section_break_drivers",
+   "fieldtype": "Section Break",
+   "label": "Renter's Drivers"
+  },
+  {
+   "fieldname": "drivers",
+   "fieldtype": "Table",
+   "label": "Drivers",
+   "options": "Rental Contract Driver",
+   "description": "Everyone allowed to drive. Needed without a chauffeur."
+  },
+  {
+   "fieldname": "section_break_price",
+   "fieldtype": "Section Break",
+   "label": "Price and Terms"
+  },
+  {
+   "fieldname": "price_list",
+   "fieldtype": "Link",
+   "label": "Price List",
+   "options": "Price List"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "read_only": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "rental_amount",
+   "fieldtype": "Currency",
+   "label": "Rental Amount",
+   "options": "currency",
+   "description": "Before tax.",
+   "non_negative": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Security Deposit",
+   "options": "currency",
+   "non_negative": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "column_break_terms_values",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "day_rate",
+   "fieldtype": "Currency",
+   "label": "Day Rate",
+   "options": "currency",
+   "non_negative": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "week_rate",
+   "fieldtype": "Currency",
+   "label": "Week Rate",
+   "options": "currency",
+   "non_negative": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "month_rate",
+   "fieldtype": "Currency",
+   "label": "Month Rate",
+   "options": "currency",
+   "non_negative": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "included_km_per_day",
+   "fieldtype": "Int",
+   "label": "Included Km per Day",
+   "description": "0 means unlimited.",
+   "non_negative": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "excess_km_rate",
+   "fieldtype": "Currency",
+   "label": "Rate per Extra Km",
+   "options": "currency",
+   "non_negative": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "section_break_movement",
+   "fieldtype": "Section Break",
+   "label": "Handover and Return"
+  },
+  {
+   "fieldname": "handed_over_at",
+   "fieldtype": "Datetime",
+   "label": "Handed Over At",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "odometer_out",
+   "fieldtype": "Int",
+   "label": "Odometer at Handover",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_return",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "returned_at",
+   "fieldtype": "Datetime",
+   "label": "Returned At",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "odometer_in",
+   "fieldtype": "Int",
+   "label": "Odometer at Return",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_break_charges",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "charges",
+   "fieldtype": "Table",
+   "label": "Additional Charges",
+   "options": "Rental Contract Charge",
+   "allow_on_submit": 1,
+   "no_copy": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "total_charges",
+   "fieldtype": "Currency",
+   "label": "Total Charges",
+   "options": "currency",
+   "allow_on_submit": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Before Tax",
+   "options": "currency",
+   "allow_on_submit": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "permlevel": 1
+  },
+  {
+   "fieldname": "section_break_agreement",
+   "fieldtype": "Section Break",
+   "label": "Agreement"
+  },
+  {
+   "fieldname": "tc_name",
+   "fieldtype": "Link",
+   "label": "Terms and Conditions",
+   "options": "Terms and Conditions"
+  },
+  {
+   "fieldname": "terms",
+   "fieldtype": "Text Editor",
+   "label": "Terms",
+   "fetch_from": "tc_name.terms",
+   "fetch_if_empty": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-09 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "Rental Contract",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Rental Manager",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Rental Agent",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Manager"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User"
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Fleet Rental Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Fleet Rental Agent"
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Fleet Manager"
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Accounts Manager"
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Accounts User"
+  }
+ ],
+ "search_fields": "customer_name,vehicle",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "customer_name",
+ "track_changes": 1
+}

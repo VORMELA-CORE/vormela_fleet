@@ -1,0 +1,198 @@
+{
+ "app": "vormela_fleet",
+ "creation": "2026-12-08 20:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "car",
+ "items": [
+  {
+   "icon": "house",
+   "label": "Home",
+   "link_to": "Vormela Fleet",
+   "link_type": "Workspace",
+   "type": "Link"
+  },
+  {
+   "icon": "receipt",
+   "label": "Finance",
+   "link_to": "Fleet Finance",
+   "link_type": "Workspace",
+   "type": "Link"
+  },
+  {
+   "icon": "calendar-clock",
+   "label": "Rental Activity",
+   "link_to": "Rental Activity",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "calendar",
+   "label": "Reservations",
+   "link_to": "Rental Reservation",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "file-pen",
+   "label": "Contracts",
+   "link_to": "Rental Contract",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "clipboard-check",
+   "label": "Inspections",
+   "link_to": "Vehicle Inspection",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "triangle-alert",
+   "label": "Damage",
+   "link_to": "Vehicle Damage",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "users",
+   "label": "Assignments",
+   "link_to": "Fleet Assignment",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "wrench",
+   "label": "Maintenance",
+   "link_to": "Vehicle Maintenance",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "fuel",
+   "label": "Fuel",
+   "link_to": "Fleet Fuel Entry",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "calendar-clock",
+   "label": "Service Due",
+   "link_to": "Vehicle Service Due",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "receipt",
+   "label": "Operating Costs",
+   "link_to": "Vehicle Operating Costs",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "calendar-check",
+   "label": "Availability",
+   "link_to": "Vehicle Availability",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "chart-column",
+   "label": "Utilization",
+   "link_to": "Vehicle Utilization",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "wallet",
+   "label": "Rental Billing",
+   "link_to": "Rental Billing",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "chart-column",
+   "label": "Revenue",
+   "link_to": "Rental Revenue",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "chart-column",
+   "label": "Profitability",
+   "link_to": "Vehicle Profitability",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "table",
+   "label": "Driver Assignments",
+   "link_to": "Driver Assignments",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "car",
+   "label": "Vehicle",
+   "link_to": "Vehicle",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "id-card",
+   "label": "Driver",
+   "link_to": "Driver",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "file-text",
+   "label": "Documents",
+   "link_to": "Fleet Document",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "table",
+   "label": "Fleet Register",
+   "link_to": "Fleet Register",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "calendar-clock",
+   "label": "Document Expiry",
+   "link_to": "Fleet Document Expiry",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "icon": "shapes",
+   "label": "Vehicle Category",
+   "link_to": "Vehicle Category",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "map-pin",
+   "label": "Location",
+   "link_to": "Location",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "icon": "settings",
+   "label": "Settings",
+   "link_to": "Fleet Settings",
+   "link_type": "DocType",
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-09 23:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "Vormela Fleet",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Vormela Fleet"
+}

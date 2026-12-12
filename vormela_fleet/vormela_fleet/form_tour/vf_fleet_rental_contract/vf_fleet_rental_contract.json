@@ -1,0 +1,60 @@
+{
+ "creation": "2026-12-09 23:59:00.000000",
+ "docstatus": 0,
+ "doctype": "Form Tour",
+ "idx": 0,
+ "is_standard": 1,
+ "list_name": "List",
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "VF Fleet Rental Contract",
+ "owner": "Administrator",
+ "reference_doctype": "Rental Contract",
+ "save_on_complete": 0,
+ "steps": [
+  {
+   "description": "Who signs the agreement. Starting from a reservation fills this in.",
+   "fieldname": "customer",
+   "label": "Customer",
+   "position": "Bottom",
+   "title": "Customer",
+   "ui_tour": 0
+  },
+  {
+   "description": "The exact vehicle that goes out.",
+   "fieldname": "vehicle",
+   "label": "Vehicle",
+   "position": "Bottom",
+   "title": "Vehicle",
+   "ui_tour": 0
+  },
+  {
+   "description": "When the rental begins.",
+   "fieldname": "start_datetime",
+   "label": "Start",
+   "position": "Bottom",
+   "title": "Start",
+   "ui_tour": 0
+  },
+  {
+   "description": "Submitting books the vehicle until this time.",
+   "fieldname": "end_datetime",
+   "label": "Due back",
+   "position": "Bottom",
+   "title": "Due back",
+   "ui_tour": 0
+  },
+  {
+   "description": "Everyone allowed to drive, with their licences.",
+   "fieldname": "drivers",
+   "label": "Drivers",
+   "position": "Bottom",
+   "title": "Drivers",
+   "ui_tour": 0
+  }
+ ],
+ "title": "Fleet Rental Contract",
+ "ui_tour": 0,
+ "view_name": "Workspaces"
+}

@@ -1,0 +1,35 @@
+{% from "vormela_fleet/templates/print/fleet.html" import header, facts, paragraph, signatures with context %}
+{% set titles = {"Handover": _("Vehicle Handover Report"), "Return": _("Vehicle Return Report")} %}
+{{ header(titles.get(doc.inspection_type) or _("Vehicle Inspection Report")) }}
+{{ facts([
+	(_("Vehicle"), vehicle_label(doc.vehicle)),
+	(_("Rental Contract"), doc.rental_contract),
+	(_("Inspected"), doc.get_formatted("inspected_at") if doc.inspected_at else None),
+	(_("Odometer"), doc.odometer),
+	(_("Fuel Level"), _(doc.fuel_level) if doc.fuel_level else None),
+]) }}
+
+{% if doc.get("items") %}
+<table class="table table-bordered table-condensed">
+	<tr><th>{{ _("Item") }}</th><th style="width: 12%">{{ _("OK") }}</th><th>{{ _("Remarks") }}</th></tr>
+	{% for row in doc.get("items") %}
+	<tr style="page-break-inside: avoid">
+		<td>{{ row.item | e }}</td>
+		<td>{{ _("Yes") if row.is_ok else _("No") }}</td>
+		<td>{{ (row.remarks or "") | e }}</td>
+	</tr>
+	{% endfor %}
+</table>
+{% endif %}
+
+{% set damages = frappe.get_all("Vehicle Damage", filters={"inspection": doc.name}, pluck="description") %}
+{% if damages %}
+<h5>{{ _("Damage Noted") }}</h5>
+<ul>{% for damage in damages %}<li>{{ damage | e }}</li>{% endfor %}</ul>
+{% endif %}
+{{ paragraph(_("Notes"), doc.notes) }}
+{% if doc.signature %}
+<p><img src="{{ doc.signature | e }}" style="max-height: 80px"><br>{{ (doc.signed_by or "") | e }}</p>
+{% else %}
+{{ signatures(_("Customer"), _("Inspected By")) }}
+{% endif %}

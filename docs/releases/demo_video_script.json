@@ -1,0 +1,102 @@
+[
+	{
+		"name": "01-home",
+		"text": "This is Vormela Fleet: car rental and fleet management, built into Frappe and ERPNext. The rental desk starts the day here. Vehicles out, returns due, overdue rentals, reservations to confirm, and cars in the workshop, all on one screen."
+	},
+	{
+		"name": "02-reservation",
+		"text": "A walk-in customer needs an economy car for three days. The agent opens a new reservation and chooses the customer."
+	},
+	{
+		"name": "02a-dates",
+		"text": "Then the pickup and return times, and the desk at each end."
+	},
+	{
+		"name": "02c-category",
+		"text": "The vehicle category, and the tariff that prices the rental."
+	},
+	{
+		"name": "02b-confirm",
+		"text": "Confirming the reservation assigns a free car of that category, so it can never be double-booked."
+	},
+	{
+		"name": "03-contract",
+		"text": "One click turns the reservation into a rental contract."
+	},
+	{
+		"name": "03a-driver",
+		"text": "The renter's driver is added, and the tariff supplies the rate, the deposit and the mileage allowance."
+	},
+	{
+		"name": "03b-submit",
+		"text": "Submitting the contract confirms the booking and fixes the price."
+	},
+	{
+		"name": "04-handover",
+		"text": "At the counter, the car is handed over with an inspection."
+	},
+	{
+		"name": "04a-readings",
+		"text": "The agent records the odometer and the fuel level, against a checklist of the car's condition."
+	},
+	{
+		"name": "04b-submit",
+		"text": "Once submitted, the contract is active, and the car shows as out."
+	},
+	{
+		"name": "05-return",
+		"text": "Meanwhile, a corporate customer returns their executive car."
+	},
+	{
+		"name": "05a-readings",
+		"text": "The return inspection records mileage and fuel."
+	},
+	{
+		"name": "05b-submit",
+		"text": "Any damage or fuel shortfall becomes a charge on the contract."
+	},
+	{
+		"name": "06-invoice",
+		"text": "Billing creates a standard ERPNext sales invoice straight from the contract."
+	},
+	{
+		"name": "06a-submit",
+		"text": "Security deposits are held and refunded through your accounts."
+	},
+	{
+		"name": "07-availability",
+		"text": "The availability report shows every car across both branches, and the booking holding it."
+	},
+	{
+		"name": "08-maintenance",
+		"text": "The workshop sees services due, by date or by mileage."
+	},
+	{
+		"name": "08a-job",
+		"text": "A repair in progress takes the car out of rental until the job is complete."
+	},
+	{
+		"name": "09-reports",
+		"text": "Managers track vehicle utilisation,"
+	},
+	{
+		"name": "09a-revenue",
+		"text": "revenue for each vehicle,"
+	},
+	{
+		"name": "09b-profit",
+		"text": "and profitability, with every running cost set against rental income."
+	},
+	{
+		"name": "10-finance",
+		"text": "Finance sees rental revenue by month, and unpaid invoices."
+	},
+	{
+		"name": "10a-expiry",
+		"text": "Insurance, registration and road tax are tracked, so nothing expires unnoticed."
+	},
+	{
+		"name": "11-close",
+		"text": "Vormela Fleet. From reservation to return, and from the workshop to the bottom line, in the ERP you already run."
+	}
+]

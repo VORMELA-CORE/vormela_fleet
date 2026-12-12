@@ -1,0 +1,60 @@
+{
+ "creation": "2026-12-09 23:59:00.000000",
+ "docstatus": 0,
+ "doctype": "Form Tour",
+ "idx": 0,
+ "is_standard": 1,
+ "list_name": "List",
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "VF Fleet Reservation",
+ "owner": "Administrator",
+ "reference_doctype": "Rental Reservation",
+ "save_on_complete": 0,
+ "steps": [
+  {
+   "description": "Who is booking.",
+   "fieldname": "customer",
+   "label": "Customer",
+   "position": "Bottom",
+   "title": "Customer",
+   "ui_tour": 0
+  },
+  {
+   "description": "What they want to drive. A particular vehicle can be chosen later.",
+   "fieldname": "vehicle_category",
+   "label": "Category",
+   "position": "Bottom",
+   "title": "Category",
+   "ui_tour": 0
+  },
+  {
+   "description": "When they collect the vehicle.",
+   "fieldname": "pickup_datetime",
+   "label": "Pickup",
+   "position": "Bottom",
+   "title": "Pickup",
+   "ui_tour": 0
+  },
+  {
+   "description": "When they bring it back.",
+   "fieldname": "return_datetime",
+   "label": "Return",
+   "position": "Bottom",
+   "title": "Return",
+   "ui_tour": 0
+  },
+  {
+   "description": "An enquiry holds nothing. Confirmed keeps a vehicle free for them.",
+   "fieldname": "status",
+   "label": "Status",
+   "position": "Bottom",
+   "title": "Status",
+   "ui_tour": 0
+  }
+ ],
+ "title": "Fleet Reservation",
+ "ui_tour": 0,
+ "view_name": "Workspaces"
+}

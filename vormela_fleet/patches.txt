@@ -1,0 +1,9 @@
+[pre_model_sync]
+
+[post_model_sync]
+vormela_fleet.patches.v0_0.set_up_foundation
+vormela_fleet.patches.v0_0.add_vehicle_fleet_fields
+vormela_fleet.patches.v0_0.add_reservation_setup
+vormela_fleet.patches.v0_0.add_maintenance_setup
+vormela_fleet.patches.v0_0.add_billing_setup
+vormela_fleet.patches.v0_0.add_rental_units

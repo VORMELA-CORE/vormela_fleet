@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 20:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reservation_hold_hours",
+  "column_break_rules",
+  "return_grace_minutes",
+  "charge_item",
+  "support_section",
+  "support_url",
+  "support_token"
+ ],
+ "fields": [
+  {
+   "default": "24",
+   "description": "An unconfirmed reservation keeps its vehicle for this long.",
+   "fieldname": "reservation_hold_hours",
+   "fieldtype": "Int",
+   "label": "Reservation Hold (Hours)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_rules",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "60",
+   "description": "A return this late is not charged.",
+   "fieldname": "return_grace_minutes",
+   "fieldtype": "Int",
+   "label": "Return Grace Period (Minutes)",
+   "non_negative": 1
+  },
+  {
+   "description": "Invoice item for damage, fuel, cleaning and other charges. Empty: the rental item.",
+   "fieldname": "charge_item",
+   "fieldtype": "Link",
+   "label": "Charge Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "support_section",
+   "fieldtype": "Section Break",
+   "label": "Support"
+  },
+  {
+   "description": "Support requests are sent to this https address. Leave empty to turn sending off.",
+   "fieldname": "support_url",
+   "fieldtype": "Data",
+   "label": "Support Address"
+  },
+  {
+   "fieldname": "support_token",
+   "fieldtype": "Password",
+   "label": "Support Token"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-09 23:59:00.000000",
+ "modified_by": "Administrator",
+ "module": "Vormela Fleet",
+ "name": "Fleet Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Fleet Rental Manager"
+  },
+  {
+   "read": 1,
+   "role": "Fleet Manager"
+  },
+  {
+   "read": 1,
+   "role": "Accounts Manager"
+  },
+  {
+   "read": 1,
+   "role": "Accounts User"
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
