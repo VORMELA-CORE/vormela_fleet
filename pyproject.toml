@@ -25,8 +25,9 @@ build-backend = "flit_core.buildapi"
 
 # These dependencies are only installed when developer mode is enabled
 [tool.bench.frappe-dependencies]
-frappe = ">=16.61.0,<17.0.0"
-erpnext = ">=16.61.0,<17.0.0"
+# Frappe Cloud reads "version 16" as 16.0.0, so a higher floor matches nothing there
+frappe = ">=16.0.0,<17.0.0"
+erpnext = ">=16.0.0,<17.0.0"
 
 [tool.bench.dev-dependencies]
 # package_name = "~=1.1.0"
