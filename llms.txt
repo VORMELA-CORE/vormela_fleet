@@ -17,5 +17,5 @@ Frappe and ERPNext 16.61 or later on MariaDB. It has no telemetry and keeps all 
 ## About
 
 - Publisher: Vormela Core, https://vormelacore.com
-- Developer: Hassan Ali, https://hassanalifrappe.dev/
+- Product page: https://www.vormelacore.com/products/vormela-fleet
 - Support: support@vormelacore.com

@@ -17,7 +17,7 @@ Vehicle rental and fleet management for ERPNext, built as a native Frappe app.
 ![MariaDB](https://img.shields.io/badge/MariaDB-required-003545)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](license.txt)
 
-[User manual](https://arc.vormelacore.com/fleet) · [Install](#install) · [Features](#features) · [Screenshots](#screenshots) · [Support](#support-and-contact)
+[Product page](https://www.vormelacore.com/products/vormela-fleet) · [User manual](https://arc.vormelacore.com/fleet) · [Install](#install) · [Features](#features) · [Screenshots](#screenshots) · [Support](#support-and-contact)
 
 </div>
 
@@ -123,7 +123,7 @@ No. It has no analytics or telemetry. See [PRIVACY.md](PRIVACY.md).
 No. It covers the rental desk, the workshop, the fleet and the money.
 
 **Who builds it, and how do I get help?**
-Vormela Core, led by Hassan Ali. Email support@vormelacore.com or [book a call](https://cal.com/vormela-core).
+Vormela Core. Email support@vormelacore.com or [book a call](https://cal.com/vormela-core).
 
 ## Requirements
 
@@ -234,14 +234,7 @@ growing businesses in the UK, Europe, the Gulf and the US.
 | Newsletter | The Core Dispatch, on the website and on LinkedIn |
 | Documentation | [arc.vormelacore.com](https://arc.vormelacore.com) |
 
-## Developer
-
-Built and maintained by **Hassan Ali**, founder of Vormela Core, Frappe and ERPNext developer, Lahore, Pakistan.
-
-| | |
-|---|---|
-| Portfolio | [hassanalifrappe.dev](https://hassanalifrappe.dev/) |
-| GitHub | [github.com/Hassan0703](https://github.com/Hassan0703) |
+## Services
 
 Need ERPNext implementation, a custom Frappe app, a migration or support? [Book a call](https://cal.com/vormela-core).
 
